@@ -131,6 +131,9 @@ export function skill22(repo) {
   }
   const markers = scanLines(repo, (p) => CODE_EXT.has(path.extname(p)) && !isTest(p), [
     { re: /\b(HACK|FIXME|XXX|WORKAROUND)\b|\bdo not touch\b|\bdon'?t ask\b/i, kind: 'workaround_marker' },
+    // A count typed into code freezes a moving fact (fanz-github-mcp ATOM_COUNT.md): flag it.
+    { re: /atoms?\b.*?['"\s:=(|]([1-9],\d{3}|[1-9]\d{3})\b/i, kind: 'frozen_count',
+      unless: (lines, i) => /^\s*(\/\/|\*|#|\/\*)/.test(lines[i]) || /\b(limit|max|min|timeout|port|chars|ms|size)\b/i.test(lines[i]) || /[<>]=?\s*[1-9],?\d{3}\b/.test(lines[i]) },
   ]);
   ev.push(...markers);
   const authors = git(repo.dir, 'log', '--format=%ae').split('\n').filter(Boolean);

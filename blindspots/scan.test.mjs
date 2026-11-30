@@ -77,3 +77,8 @@ test('30 cortex lists what ran and what each GAP needs', () => {
   assert.ok(c.covered.includes(24) && c.covered.includes(29));
   assert.ok(c.gapSkills.some((g) => g.skill === 20 && /traces/.test(g.needs)));
 });
+
+test('22 flags counts typed into code (frozen facts)', () => {
+  const res = scanRepo(fixture({ 'README.md': '# x\nok', 'src/a.tsx': "const [atoms, setAtoms] = useState('1,690');\nconst n = d.brain_atoms || '1,684'\nconst ok = d.brain_atoms > 0 ? d.brain_atoms : null\n" }));
+  assert.equal(by(res, 22).evidence.filter((e) => e.kind === 'frozen_count').length, 2);
+});
