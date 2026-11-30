@@ -1,6 +1,6 @@
 # Skill 22: Knowledge Gap Detector
 
-**Status**: Wave-5. File exists. Never ran. Not in orchestrator. Not promoted to Brain.  
+**Status**: RUNS in `blindspots/scan.mjs` (2026-11-30). Missing or placeholder READMEs, HACK/FIXME/WORKAROUND markers, single-human-author (bus factor 1). Doc-vs-code staleness needs history. Not promoted to Brain.  
 **Source**: Blind Spot 3 — `DNA_BLIND_SPOTS_ANALYSIS.md`  
 **Output**: `22_knowledge_gaps.json`  
 **Needs**: git authorship + doc mtime vs code mtime. Slack/team dumps stay quarantined — not Brain.

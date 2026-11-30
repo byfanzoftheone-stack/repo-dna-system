@@ -1,6 +1,6 @@
 # Skill 30: Blind-spot Cortex
 
-**Status**: Wave-5. File exists. Never ran. Not in orchestrator. Not promoted to Brain.  
+**Status**: RUNS in `blindspots/scan.mjs` (2026-11-30). Synthesis of what ran, plus what each GAP skill needs. Never promotes. Not promoted to Brain.  
 **Source**: Synthesis of skills 20–29. Copilot analog claimed in v2 docs.  
 **Output**: `30_blind_spot_cortex.json`  
 **Needs**: outputs from 20–29. Will not invent a portfolio of runtime failures.

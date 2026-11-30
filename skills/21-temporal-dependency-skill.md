@@ -1,6 +1,6 @@
 # Skill 21: Temporal Dependency Analyzer
 
-**Status**: Wave-5. File exists. Never ran. Not in orchestrator. Not promoted to Brain.  
+**Status**: RUNS in `blindspots/scan.mjs` (2026-11-30). Within-repo and cross-repo major-version drift from package.json. Lockfile history needs a full clone; GAP on shallow clones. Not promoted to Brain.  
 **Source**: Blind Spot 2 — `DNA_BLIND_SPOTS_ANALYSIS.md`  
 **Output**: `21_temporal_deps.json`  
 **Needs**: lockfile history across repos over a time window.

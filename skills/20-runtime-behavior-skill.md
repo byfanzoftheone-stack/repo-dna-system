@@ -1,6 +1,6 @@
 # Skill 20: Runtime Behavior Analyzer
 
-**Status**: Wave-5. File exists. Never ran. Not in orchestrator. Not promoted to Brain.  
+**Status**: GAP in `blindspots/scan.mjs` (2026-11-30). Always GAP until live traces, heap and GC metrics exist. Not promoted to Brain.  
 **Source**: Blind Spot 1 — `DNA_BLIND_SPOTS_ANALYSIS.md`  
 **Output**: `20_runtime_behavior.json`  
 **Needs**: live traces / heap / GC / queue metrics. Static tree is not enough.

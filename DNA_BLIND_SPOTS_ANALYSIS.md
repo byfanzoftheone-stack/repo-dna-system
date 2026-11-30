@@ -1,4 +1,6 @@
 # 🕵️ BLIND SPOTS IN PORTFOLIO-SCALE PORTFOLIO ANALYSIS
+> **Implementation status (2026-11-30).** Skills 20–30 now run as `blindspots/scan.mjs` (Node 22, built-ins only, read-only). Skills 21, 22, 24, 25, 27 and 29 report findings with file:line evidence from code and git; 20, 23, 26 and 28 report GAP with the exact telemetry they need, because a static tree cannot show runtime behaviour. Skill 30 combines both. Run `node blindspots/scan.mjs <repo>` or `--portfolio <folder>`; tests: `node --test blindspots/scan.test.mjs`. See `blindspots/README.md`.
+
 **Critical Gaps That Standard Tools Miss**  
 **Version**: 1.0 - Complete Blind Spot Analysis  
 **Date**: 2026-09-06  

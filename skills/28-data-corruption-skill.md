@@ -1,6 +1,6 @@
 # Skill 28: Data Corruption Analyzer
 
-**Status**: Wave-5. File exists. Never ran. Not in orchestrator. Not promoted to Brain.  
+**Status**: GAP in `blindspots/scan.mjs` (2026-11-30). Always GAP until transform paths and stored samples exist. Not promoted to Brain.  
 **Source**: Blind Spot 9 — `DNA_BLIND_SPOTS_ANALYSIS.md`  
 **Output**: `28_data_flow.json`  
 **Needs**: transform paths + stored samples. A `db.save` is not proof of integrity.

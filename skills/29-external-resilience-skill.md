@@ -1,6 +1,6 @@
 # Skill 29: External Dependency Resilience
 
-**Status**: Wave-5. File exists. Never ran. Not in orchestrator. Not promoted to Brain.  
+**Status**: RUNS in `blindspots/scan.mjs` (2026-11-30). Outbound calls with no timeout, fetch() given a { timeout } option (ignored by fetch), Python requests without timeout=. Outage behaviour stays GAP. Not promoted to Brain.  
 **Source**: Blind Spot 10 — `DNA_BLIND_SPOTS_ANALYSIS.md`  
 **Output**: `29_external_deps.json`  
 **Needs**: outbound calls + timeout / retry / circuit-breaker evidence.
