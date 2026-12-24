@@ -5,6 +5,8 @@
 
 ---
 
+> **This is a design, not a finished build.** The check marks below are goals. For what runs today, see `README.md`.
+
 ## 🎯 EXECUTIVE VISION
 
 Transform the DNA Repository System from a **single-repo analyzer** into a **unified, intelligent ecosystem** that:
