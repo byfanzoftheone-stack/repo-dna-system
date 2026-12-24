@@ -449,7 +449,7 @@ POST /api/dna/batch
 
 ### Data Privacy
 - Sensitive data sanitization
-- GDPR-compliant storage
+- Storage designed with GDPR in mind (goal, not reviewed)
 - Audit logging for all access
 
 ### Accuracy Validation
